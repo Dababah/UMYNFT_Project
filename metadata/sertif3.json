@@ -1,0 +1,15 @@
+{
+  "name": "UMYNFT Sertifikat #3",
+  "description": "Sertifikat mahasiswa pintar UMY",
+  "image": "ipfs://bafybeicinnaqmlvgzfhsnowqtq2z22kx2pgb6j2f22zgon2xtkmujtzw5q",
+  "attributes": [
+    {
+      "trait_type": "Institusi",
+      "value": "Universitas Muhammadiyah Yogyakarta"
+    },
+    {
+      "trait_type": "Fakultas",
+      "value": "Teknologi Informasi"
+    }
+  ]
+}

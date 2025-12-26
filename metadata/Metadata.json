@@ -1,0 +1,9 @@
+{
+  "name": "UMYNFT Sertifikat #1",
+  "description": "Sertifikat Digital Mahasiswa UMY",
+ "image": "ipfs://bafkreih4wd6bekow3cqanwm4czx25il3vmmt2ivx3zxn6pyqxymtiqlqda",
+  "attributes": [
+    { "trait_type": "Matakuliah", "value": "Blockchain" },
+    { "trait_type": "Tahun", "value": "2025" }
+  ]
+}

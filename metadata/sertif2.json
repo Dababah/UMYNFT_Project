@@ -1,0 +1,15 @@
+{
+  "name": "UMYNFT Sertifikat #2",
+  "description": "Sertifikat Information Technology UMY",
+  "image": "ipfs://bafybeibk44reiklpgzwxg7wcqexb6knohaherkqdrkeqs5plwz4bcw4u7q",
+  "attributes": [
+    {
+      "trait_type": "Program Studi",
+      "value": "Teknik Informatika"
+    },
+    {
+      "trait_type": "Nama Pemilik",
+      "value": "Muhammad Fawwaz Ali"
+    }
+  ]
+}
